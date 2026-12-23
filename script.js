@@ -30,8 +30,8 @@ const PORTFOLIO_CONFIG = {
       title: 'Study Shared AI',
       category: 'FULL-STACK',
       status: 'Completed',
-      liveUrl: '',       // <-- Paste live Study Shared AI URL here
-      repoUrl: '',       // <-- Paste GitHub repo URL here
+      liveUrl: 'https://study-share-ai.vercel.app/',       // <-- Paste live Study Shared AI URL here
+      repoUrl: 'https://github.com/arya-asati/Study-Share-AI',       // <-- Paste GitHub repo URL here
       image: '',
       summary: 'HTML, CSS, JavaScript + Groq API powered tool for fast study summaries and question generation.',
       specs: { Stack: 'HTML, CSS, JS, Groq API', Purpose: 'Summaries & Quizzes' }
