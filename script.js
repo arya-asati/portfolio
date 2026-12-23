@@ -10,8 +10,8 @@ const PORTFOLIO_CONFIG = {
       title: 'MITAOE AI College Assistant',
       category: 'AI / CHATBOT',
       status: 'Completed',
-      liveUrl: '',       // <-- Paste live Chatbot URL here
-      repoUrl: '',       // <-- Paste GitHub repo URL here
+      liveUrl: 'https://aryamitaoe-chatbot.vercel.app/',       // <-- Paste live Chatbot URL here
+      repoUrl: 'https://github.com/arya-asati/mitaoe.web-chatbot',       // <-- Paste GitHub repo URL here
       image: '',         // <-- Optional: 'assets/projects/chatbot.png'
       summary: 'AI chatbot that helps MITAOE students access college information, academic resources, and common queries.',
       specs: { Stack: 'Python, LLM API', Interface: 'Web Chatbot', Status: 'Completed' }
